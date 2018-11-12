@@ -6,7 +6,7 @@ SCAP Security Guide <br>
 
 ENV: <br>
 
-OVAL for check vaule on /etc/pam.d/sshd 
+OVAL for check value on /etc/pam.d/sshd 
 
 accounts_passwords_pam_tally_deny.xml <br>
 
